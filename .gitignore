@@ -1,0 +1,20 @@
+# Build output
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.su
+*.cyclo
+*.dep
+
+# Eclipse / STM32CubeIDE
+.settings/
+*.launch
+
+# STM32CubeMX generated (keep .ioc, ignore backups)
+*.ioc.bak
